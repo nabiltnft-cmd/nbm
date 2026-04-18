@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NBM Global</title>
+
+<link rel="icon" href="logo.jpg">
+
+<style>
+
+/* RESET */
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  background:#0b0b0c;
+  color:#fff;
+  line-height:1.6;
+}
+
+/* HEADER */
+header {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 20px;
+  background:#000;
+  position:sticky;
+  top:0;
+}
+
+header img { height:35px; }
+
+nav a {
+  color:#fff;
+  text-decoration:none;
+  margin:0 10px;
+  font-size:14px;
+}
+
+/* HERO */
+.hero {
+  text-align:center;
+  padding:80px 20px;
+  animation:fadeIn 1.5s;
+}
+
+.hero h1 {
+  font-size:32px;
+}
+
+.hero p {
+  margin:10px 0;
+  color:#ccc;
+}
+
+/* BUTTON */
+.btn {
+  display:inline-block;
+  padding:10px 20px;
+  margin:10px;
+  border:none;
+  background:#fff;
+  color:#000;
+  cursor:pointer;
+  border-radius:5px;
+}
+
+/* SECTION */
+.section {
+  padding:50px 20px;
+  text-align:center;
+}
+
+/* GRID */
+.grid {
+  display:grid;
+  grid-template-columns:1fr;
+  gap:15px;
+  margin-top:20px;
+}
+
+/* CARD */
+.card {
+  border:1px solid #444;
+  padding:20px;
+  border-radius:10px;
+  animation:slideUp 1s;
+}
+
+/* COLOR SECTION */
+.color {
+  background:linear-gradient(45deg,orange,pink,yellow);
+  color:#000;
+}
+
+/* INPUT */
+input {
+  padding:10px;
+  width:80%;
+  max-width:300px;
+}
+
+/* YOUTUBE */
+iframe {
+  width:100%;
+  height:220px;
+  border:none;
+  border-radius:10px;
+}
+
+/* FOOTER */
+footer {
+  padding:20px;
+  text-align:center;
+  background:#000;
+  color:#aaa;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {opacity:0;}
+  to {opacity:1;}
+}
+
+@keyframes slideUp {
+  from {transform:translateY(30px); opacity:0;}
+  to {transform:translateY(0); opacity:1;}
+}
+
+/* RESPONSIVE */
+@media(min-width:768px) {
+  .hero h1 { font-size:50px; }
+  .grid { grid-template-columns:repeat(3,1fr); }
+  iframe { height:400px; }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.jpg">
+  <nav>
+    <a href="#">Home</a>
+    <a href="#ideas">Ideas</a>
+    <a href="#learn">Learn</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>NBM Global</h1>
+  <p>Start Your Business From Zero</p>
+  <button class="btn" onclick="document.getElementById('learn').scrollIntoView()">Start Now</button>
+</section>
+
+<section class="section" id="ideas">
+  <h2>Business Ideas</h2>
+  <div class="grid">
+    <div class="card">Freelancing</div>
+    <div class="card">YouTube Channel</div>
+    <div class="card">Reselling</div>
+  </div>
+</section>
+
+<section class="section color">
+  <h2>Start With Zero Investment</h2>
+  <p>Anyone can start earning from home</p>
+</section>
+
+<section class="section" id="learn">
+  <h2>NBM Starter Pack</h2>
+
+  <div class="card">
+    <h3>Beginner Guide</h3>
+    <p>Step-by-step earning system</p>
+    <button class="btn" onclick="alert('Coming Soon!')">Get Access</button>
+  </div>
+
+</section>
+
+<section class="section">
+  <h2>Our YouTube Channel</h2>
+
+  <iframe src="https://www.youtube.com/embed?listType=user_uploads&list=NBM_GLOBAL"></iframe>
+
+  <br><br>
+
+  <a href="https://www.youtube.com/@NBM_GLOBAL" target="_blank">
+    <button class="btn">Subscribe Now</button>
+  </a>
+</section>
+
+<section class="section">
+  <h2>Join Community</h2>
+
+  <input type="text" placeholder="Enter your email">
+  <br><br>
+
+  <button class="btn" onclick="alert('You are registered!')">Join Now</button>
+</section>
+
+<footer>
+  © 2026 NBM Global
+</footer>
+
+</body>
+</html>
